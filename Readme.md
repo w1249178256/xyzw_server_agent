@@ -460,7 +460,7 @@ public class NewGameAbility implements BusinessAbility {
 
 ## 📄 版权声明
 
-本项目为商业软件，版权所有 © 2024 XyzW Helper Team。
+本项目为商业软件，版权所有 © 2025 XyzW Helper Team。
 
 **使用条款：**
 - 本软件受版权法和国际条约保护
@@ -468,13 +468,6 @@ public class NewGameAbility implements BusinessAbility {
 - 仅授权用户在许可范围内使用
 - 如需商业使用，请联系获取商业许可
 
-## 🏆 开发团队
-
-**核心团队成员：**
-- **架构师** - 负责系统架构设计和技术选型
-- **后端工程师** - 负责业务逻辑和API开发
-- **运维工程师** - 负责系统部署和运维保障
-- **测试工程师** - 负责质量保证和性能优化
 
 ## 📞 商务合作
 
