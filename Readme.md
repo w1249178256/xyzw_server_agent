@@ -479,7 +479,7 @@ public class NewGameAbility implements BusinessAbility {
 
 ### 📞 联系方式
 - 📧 **商务邮箱**: stevefeng59@gmail.com
-- 💬 **TG群聊**: 敬请期待
+- 💬 **TG群聊**: [欢迎加入](https://t.me/+SEDhXWN_OpNiMGI1)
 
 ---
 
